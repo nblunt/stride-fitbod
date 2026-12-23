@@ -1,0 +1,16 @@
+{
+  "client_id": "https://nblunt.github.io/stride-fitbod/stride.json",
+  "client_name": "Stride",
+  "redirect_uris": [
+    "https://lifeos.tail63d5c4.ts.net/api/fitbod/callback"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "scope": "workouts:read"
+}
